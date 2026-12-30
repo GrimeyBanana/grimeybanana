@@ -1,4 +1,4 @@
-<!-- --!>
+<!--
 
 grimeybanana/grimeybanana
 
@@ -9,7 +9,7 @@ Think Anybody Cared.
 
 Heres A Little Secret: I'm Not Good At Writing Readable Code! Most Of My Code Is Spaghettied Together And Then Fixed Up Later!
 
-<!-- -->
+-->
 
 <h1>Hey! Im Grimey. My Website Is Where You'll Find Everything About Me.</h1>
 
